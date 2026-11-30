@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { BATCH_NOV_16, BATCH_NOV_23 } from './batches_7_8_data.mjs';
+import { BATCH_NOV_30, BATCH_DEC_07, BATCH_DEC_14 } from './batches_9_11_data.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -4111,6 +4112,9 @@ export const BATCH_ROTATION = [
   { name: 'Batch 6 (Nov 09, 2026)', items: BATCH_NOV_09, dropDateStr: 'NOV 09, 2026' },
   { name: 'Batch 7 (Nov 16, 2026)', items: BATCH_NOV_16, dropDateStr: 'NOV 16, 2026' },
   { name: 'Batch 8 (Nov 23, 2026)', items: BATCH_NOV_23, dropDateStr: 'NOV 23, 2026' },
+  { name: 'Batch 9 (Nov 30, 2026)', items: BATCH_NOV_30, dropDateStr: 'NOV 30, 2026' },
+  { name: 'Batch 10 (Dec 07, 2026)', items: BATCH_DEC_07, dropDateStr: 'DEC 07, 2026' },
+  { name: 'Batch 11 (Dec 14, 2026)', items: BATCH_DEC_14, dropDateStr: 'DEC 14, 2026' },
 ];
 
 /**
@@ -4222,6 +4226,12 @@ export function main() {
 type RawOdditySeed = Omit<OddityItem, 'dateLogged' | 'gallery'>;
 
 // Active Drop Snapshot: ${todayStr} (${selectedBatch.name})
+const BATCH_POOL_DEC_14: RawOdditySeed[] = ${JSON.stringify(BATCH_DEC_14, null, 2)};
+
+const BATCH_POOL_DEC_07: RawOdditySeed[] = ${JSON.stringify(BATCH_DEC_07, null, 2)};
+
+const BATCH_POOL_NOV_30: RawOdditySeed[] = ${JSON.stringify(BATCH_NOV_30, null, 2)};
+
 const BATCH_POOL_NOV_23: RawOdditySeed[] = ${JSON.stringify(BATCH_NOV_23, null, 2)};
 
 const BATCH_POOL_NOV_16: RawOdditySeed[] = ${JSON.stringify(BATCH_NOV_16, null, 2)};
@@ -4278,6 +4288,21 @@ const SCHEDULED_WEEKLY_DROPS: { unlockUtcMs: number; dateLogged: string; pool: R
     unlockUtcMs: Date.UTC(2026, 10, 23, 3, 0, 0), // Monday, Nov 23, 2026 12:00 PM JST
     dateLogged: 'NOV 23, 2026',
     pool: BATCH_POOL_NOV_23,
+  },
+  {
+    unlockUtcMs: Date.UTC(2026, 10, 30, 3, 0, 0), // Monday, Nov 30, 2026 12:00 PM JST
+    dateLogged: 'NOV 30, 2026',
+    pool: BATCH_POOL_NOV_30,
+  },
+  {
+    unlockUtcMs: Date.UTC(2026, 11, 7, 3, 0, 0), // Monday, Dec 07, 2026 12:00 PM JST
+    dateLogged: 'DEC 07, 2026',
+    pool: BATCH_POOL_DEC_07,
+  },
+  {
+    unlockUtcMs: Date.UTC(2026, 11, 14, 3, 0, 0), // Monday, Dec 14, 2026 12:00 PM JST
+    dateLogged: 'DEC 14, 2026',
+    pool: BATCH_POOL_DEC_14,
   },
 ];
 
