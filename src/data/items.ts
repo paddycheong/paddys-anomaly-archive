@@ -14,7 +14,7 @@ import type { OddityItem } from './types';
 
 type RawOdditySeed = Omit<OddityItem, 'dateLogged' | 'gallery'>;
 
-// Active Drop Snapshot: DEC 07, 2026 (Batch 10 (Dec 07, 2026))
+// Active Drop Snapshot: DEC 14, 2026 (Batch 11 (Dec 14, 2026))
 const BATCH_POOL_DEC_14: RawOdditySeed[] = [
   {
     "id": "anm-151",

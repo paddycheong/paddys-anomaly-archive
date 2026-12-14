@@ -1,26 +1,26 @@
-# 📦 Weekly Curation Drop: DEC 07, 2026
+# 📦 Weekly Curation Drop: DEC 14, 2026
 
 **Curation Cadence**: Every Monday at 12:00 PM Tokyo Time (JST / 03:00 UTC)
 **Sourcing Window**: Global Previous Week (Monday to Sunday) Sales Velocity Top 15
-**Batch Summary**: 15 New Artifacts | **40% TikTok Shop** (6/15) | **Price Spectrum**: $112.00 — $4199.00 USD (All > $100)
+**Batch Summary**: 15 New Artifacts | **40% TikTok Shop** (6/15) | **Price Spectrum**: $115.00 — $680.00 USD (All > $100)
 
 | # | Code | Title | Platform | Price | Category | Curator |
 |---|---|---|---|---|---|---|
-| 1 | `CURTA-TYPE2 // #136-CRANK` | **1950s Curta Type II Mechanical Hand-Crank Pocket Pepper-Mill Calculator** | eBay Vintage | **$1650.00** | `CYBER_HARDWARE` | Felix Vance |
-| 2 | `TIKTOK-FERRO-MAG // #137-SPIKE` | **High-Viscosity Magnetic Ferrofluid Sculpting Lab Vessel & Neodymium Kit** | TikTok Shop | **$132.00** | `ODD_DESK_TACTILE` | Chloe Lin |
-| 3 | `TIKTOK-LASER-DIST // #138-OPTIC` | **Tactical Optical Laser Rangefinder & Ballistic Angle Inclinometer** | TikTok Shop | **$225.00** | `WEARABLE_ANOMALIES` | Darius Novak |
-| 4 | `PROPHET-10 // #139-POLY` | **Sequential Prophet-10 Rev 4 Polyphonic Analog Wood-Trim Synthesizer** | Reverb | **$4199.00** | `CYBER_HARDWARE` | Sora Takahashi |
-| 5 | `ORRERY-1939 // #140-SOLAR` | **Antique Geared Brass Mechanical Solar System Orrery Planetarium** | eBay Vintage | **$540.00** | `ZINES_RELICS` | Maeve O'Connor |
-| 6 | `TIKTOK-PENDULUM // #141-FOUCAULT` | **Architectural Brass Foucault Gravity Pendulum Kinetic Desk Sculpture** | TikTok Shop | **$134.00** | `ODD_DESK_TACTILE` | Chloe Lin |
-| 7 | `BRAUN-T4 // #142-RAMS` | **1962 Braun T4 Pocket Transistor Radio Designed by Dieter Rams** | eBay Vintage | **$340.00** | `UNCANNY_DOMESTIC` | Felix Vance |
-| 8 | `TIKTOK-METEOR // #143-IRON` | **Acid-Etched Hammersley Range Iron-Nickel Meteorite Widmanstätten Slice** | TikTok Shop | **$168.00** | `ZINES_RELICS` | Maeve O'Connor |
-| 9 | `ROLAND-RE201 // #144-ECHO` | **1974 Roland RE-201 Space Echo Analog Magnetic Tape Delay & Spring Reverb** | Yahoo Auctions Japan | **$1390.00** | `CYBER_HARDWARE` | Sora Takahashi |
-| 10 | `PSION-5MX // #145-PDA` | **1999 Psion Series 5mx Clamshell Sliding-Keyboard Pocket Cyberdeck** | Tindie Maker Store | **$245.00** | `CYBER_HARDWARE` | Darius Novak |
-| 11 | `TIKTOK-MULTI-EDC // #146-STEEL` | **Leatherman Stainless Steel Spring-Action Pocket Multi-Tool EDC** | TikTok Shop | **$118.00** | `WEARABLE_ANOMALIES` | Darius Novak |
-| 12 | `LEICA-M3 // #147-WETZLAR` | **1954 Leica M3 Double-Stroke 35mm Rangefinder Film Camera (Wetzlar)** | Yahoo Auctions Japan | **$2150.00** | `ZINES_RELICS` | Maeve O'Connor |
-| 13 | `TIKTOK-PRISM // #148-OPTIC` | **Laboratory Crown-Glass Optical Dispersion Equilateral Prism Sculpture** | TikTok Shop | **$112.00** | `ODD_DESK_TACTILE` | Chloe Lin |
-| 14 | `OLIVETTI-RED // #149-SOTTSASS` | **1969 Olivetti Valentine Red Portable Typewriter by Ettore Sottsass** | eBay Vintage | **$590.00** | `UNCANNY_DOMESTIC` | Felix Vance |
-| 15 | `ROLAND-SH101 // #150-MONO` | **1982 Roland SH-101 Monophonic Analog Synthesizer & Step Sequencer** | Reverb | **$1450.00** | `CYBER_HARDWARE` | Sora Takahashi |
+| 1 | `IBM-MODELM // #151-SPRING` | **1989 IBM Model M Buckling-Spring Mechanical Tank Keyboard** | eBay Vintage | **$295.00** | `CYBER_HARDWARE` | Felix Vance |
+| 2 | `TIKTOK-HOURGLASS // #152-BRASS` | **Antique-Style Turned Solid Brass Twin-Column 60-Minute Sandglass Timer** | TikTok Shop | **$139.00** | `ODD_DESK_TACTILE` | Chloe Lin |
+| 3 | `TIKTOK-RPI400 // #153-LINUX` | **Raspberry Pi 400 All-in-One Compact Linux Keyboard Computer Kit** | TikTok Shop | **$158.00** | `CYBER_HARDWARE` | Darius Novak |
+| 4 | `KORG-EM1 // #154-GROOVE` | **2001 Korg Electribe EM-1 Y2K Music Production Groovebox Synthesizer** | Reverb | **$340.00** | `CYBER_HARDWARE` | Sora Takahashi |
+| 5 | `NEGRETTI-1903 // #155-NAVAL` | **Antique Negretti & Zambra London Brass Hinged Maritime Pocket Compass** | eBay Vintage | **$285.00** | `UNCANNY_DOMESTIC` | Maeve O'Connor |
+| 6 | `TIKTOK-TENSEG // #156-NASA` | **NASA SUPERball-Inspired 6-Strut Icosahedral Tensegrity Rover Sculpture** | TikTok Shop | **$128.00** | `ODD_DESK_TACTILE` | Chloe Lin |
+| 7 | `SONY-WATCHMAN // #157-CRT` | **1980s Sony Sports Watchman Water-Resistant Flat-CRT Pocket Television** | eBay Vintage | **$265.00** | `CYBER_HARDWARE` | Felix Vance |
+| 8 | `TIKTOK-AMBER // #158-BALTIC` | **Authentic 45-Million-Year-Old Baltic Amber Fossil with Prehistoric Insect** | TikTok Shop | **$178.00** | `ZINES_RELICS` | Maeve O'Connor |
+| 9 | `KORG-KP2 // #159-TOUCH` | **Korg Kaoss Pad KP2 Dynamic X-Y Touchpad Real-Time Effects Sampler** | Yahoo Auctions Japan | **$265.00** | `CYBER_HARDWARE` | Sora Takahashi |
+| 10 | `HP-200LX // #160-DOS` | **1994 Hewlett-Packard HP 200LX MS-DOS 5.0 Palmtop Pocket PC Terminal** | Tindie Maker Store | **$340.00** | `CYBER_HARDWARE` | Darius Novak |
+| 11 | `TIKTOK-MICRO // #161-GAUGE` | **Precision Hardened Steel & Carbide External Micrometer Screw Gauge** | TikTok Shop | **$115.00** | `ODD_DESK_TACTILE` | Darius Novak |
+| 12 | `NIKON-F2 // #162-TITAN` | **1971 Nikon F2 Photomic All-Mechanical 35mm SLR Film Camera** | Yahoo Auctions Japan | **$680.00** | `ZINES_RELICS` | Maeve O'Connor |
+| 13 | `TIKTOK-KLEIN // #163-4D` | **Acme Hand-Blown Borosilicate Glass 4D Topological Klein Bottle** | TikTok Shop | **$148.00** | `ODD_DESK_TACTILE` | Chloe Lin |
+| 14 | `MORSE-KEY // #164-BRASS` | **Vintage Olive-Steel Armored Military Field Morse Telegraph Key** | eBay Vintage | **$260.00** | `ZINES_RELICS` | Felix Vance |
+| 15 | `MOOG-THEREMIN // #165-ETHER` | **Moog Etherwave Standard Dual-Antenna Analog Pitch & Volume Theremin** | Reverb | **$495.00** | `CYBER_HARDWARE` | Sora Takahashi |
 
 ### ✅ Automated Curation Verification Checklist
 - [x] Sourced strictly from Global Previous Week (Monday to Sunday) Sales Velocity Top 15 candidates
